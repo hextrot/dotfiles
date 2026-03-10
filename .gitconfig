@@ -1,0 +1,15 @@
+[user]
+	name = hextrot
+	email = hextrot@hextrot.dev
+	signingkey = 3945EE65A736D6A2
+[core]
+	editor = nano
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+[commit]
+	gpgsign = true
+[init]
+	defaultBranch = main
